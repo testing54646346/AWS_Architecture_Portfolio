@@ -1,8 +1,3 @@
-# AWS Project Progress
-Of course. A great GitHub portfolio README acts as your digital resume, and organizing it by skill level is a smart way to show your progression. This template is written from your perspective and is designed to be easily skimmable by recruiters.
-
----
-
 # ☁️ My AWS Cloud Portfolio
 
 ### 🎯 About this Portfolio
