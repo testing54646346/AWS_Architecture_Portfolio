@@ -21,3 +21,6 @@ The projects are divided into three main folders:
 * **`03_Advanced_Projects/`**: These projects involve complex, multi-service architectures that often incorporate infrastructure-as-code (IaC), security best practices, and cost optimization. They represent my ability to design and implement end-to-end, production-ready systems.
     * **Project Example:** Deploying a containerized application using ECS, ECR, and a CI/CD pipeline.
     * **Skills Demonstrated:** EC2, ECS, ECR, CloudFormation, CodePipeline, and security group configurations.
+
+Credit for project Ideas/Inspiration:
+https://github.com/shubhammurti/AWS-Projects-Portfolio
