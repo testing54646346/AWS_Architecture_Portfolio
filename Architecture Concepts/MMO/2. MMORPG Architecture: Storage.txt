@@ -1,2 +1,5 @@
 MMO architecture part 2: Storage
 
+S3 will be used for file storage. Glacier will hold any unused content from outdated marketing campaigns, old texture models, etc. This data can be egressed out of the system to an external storage platform if costs are any issue and guarantees in place that models will never be touched. S3 will hold updated marketing materials for quick retrieval through website and caching as needed. 
+
+
