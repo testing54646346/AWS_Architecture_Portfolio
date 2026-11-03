@@ -1,1 +1,7 @@
+# MMO use case — overview
 
+> **L4 hub:** Composed reference architecture for interview walkthroughs. Individual labs (L1/L2/L3) map to numbered boxes on the master diagram.
+
+**Sample phrase (Cursor agent test, 2026-11-03):** Launch-day game infra on AWS, built from teardown labs and honest ARCH-only boxes where live POC would bleed cost.
+
+**Next:** Merge detail from Processing.md and Network.md here; link anchor registry when docs/anchor-registry.md lands in repo.
