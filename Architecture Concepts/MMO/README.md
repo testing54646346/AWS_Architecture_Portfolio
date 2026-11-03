@@ -1,9 +1,12 @@
 # MMO — Architecture Concepts
 
-**Start here (SE case study hub):** [1. Overview.md](./1.%20Overview.md)
+**Start here:** [1. Overview.md](./1.%20Overview.md) — hybrid-first migration use case (discovery, stakeholders, proposal, objections, pilot criteria).
 
 | Doc | Role |
 |-----|------|
-| [1. Overview.md](./1.%20Overview.md) | L4 hub — discovery, stakeholders, anchor map, written demo |
-| [Processing.md](./1.%20MMORPG%20Architecture%3A%20Processing.md) | Phase 1 & 2 services (detail) |
-| [Network.md](./4.%20MMORPG%20Architecture%3A%20Network.md) | VPC, security layers, EU-West |
+| [1. Overview.md](./1.%20Overview.md) | Use-case walkthrough |
+| [Processing.md](./1.%20MMORPG%20Architecture:%20Processing.md) | Game server / compute architecture |
+| [Storage.md](./2.%20MMORPG%20Architecture:%20Storage.md) | S3, Glacier, asset tiers |
+| [Database.md](./3.%20MMORPG%20Architecture:%20Database.md) | Player → character → activity; RDS / DMS |
+| [Network.md](./4.%20MMORPG%20Architecture:%20Network.md) | VPC, security layers, EU-West |
+| [Security.md](./5.%20MMORPG%20Architecture:%20Security.md) | Identity, encryption, threat detection |
