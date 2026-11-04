@@ -20,18 +20,6 @@ Read the MMO folder in that order: Overview, then the four pillars, **Network la
 
 ---
 
-## Use cases
-
-| Use case | Status | Entry |
-|---|---|---|
-| **MMO / game backend** | Active case study | [Overview](Architecture%20Concepts/MMO/1.%20Overview.md) |
-| Robotics | In progress | [Architecture Concepts/Robotics Company/](Architecture%20Concepts/Robotics%20Company/) |
-| Car manufacturing | In progress | [Architecture Concepts/Car Manufacturing Company/](Architecture%20Concepts/Car%20Manufacturing%20Company/) |
-
-The MMO story is a **hybrid-first migration**: ~10k players on three office servers; Phase 1 moves one world (~3k) onto an M-family instance in Ireland with Auto Scaling max 2; Phase 2 is a full lift if the pilot holds; Phase 3 is containers and (only if measured) a second site for Poland.
-
----
-
 ## Labs (building blocks)
 
 Each lab is a single service or a small pairing. They are the hands-on evidence behind the MMO boxes, not a separate beginner track.
