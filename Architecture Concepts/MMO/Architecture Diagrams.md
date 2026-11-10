@@ -1,3 +1,5 @@
+**Estimated reading time:** ~1 min
+
 Diagrams for networking
 Diagrams for EC2 scaling
 Diagrams for MMO
