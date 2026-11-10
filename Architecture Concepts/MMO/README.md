@@ -1,6 +1,6 @@
 # MMO Architecture Concepts
 
-**Estimated reading time:** ~1 min (index only — full walkthrough ~34 min)
+**Estimated reading time:** ~1 min (index only; full walkthrough ~34 min)
 
 **Start here:** [1. Overview.md](./1.%20Overview.md) (hybrid-first use case: discovery, stakeholders, proposal, fit/risks, pilot criteria).
 
