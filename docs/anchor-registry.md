@@ -63,7 +63,7 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 | MMO-GL-01 | GameLift / dedicated servers | — | ARCH ONLY | |
 
 **Use case entry point:** `Architecture Concepts/MMO/README.md`  
-**Legacy docs to merge:** `1. MMORPG Architecture: Processing.md`, `4. MMORPG Architecture: Network.md` → README + optional `docs/phase-1.md` / `docs/phase-2.md`
+**Pillar docs (read order):** `1. Overview.md` → `2. … Processing` → `3. Storage` → `4. Database` → `5. Security` → `6. … Network` (foundation map last).
 
 ---
 

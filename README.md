@@ -9,14 +9,14 @@ Sales-engineering style AWS work: one customer-shaped use case, with hands-on la
 | If you want… | Open |
 |---|---|
 | The story (discovery, stakeholders, fit/risks, pilot criteria) | [MMO Overview](Architecture%20Concepts/MMO/1.%20Overview.md) |
-| Compute (EC2, Auto Scaling, NLB vs ALB, Lambda) | [Processing](Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture:%20Processing.md) |
-| Files (S3, Glacier) | [Storage](Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture:%20Storage.md) |
-| Player data (RDS, DMS) | [Database](Architecture%20Concepts/MMO/3.%20MMORPG%20Architecture:%20Database.md) |
-| Identity, encryption, network lock-down | [Security](Architecture%20Concepts/MMO/5.%20MMORPG%20Architecture:%20Security.md) |
-| Foundation map (read last): VPC, NLB, RDS, S3, VPN | [Network](Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture:%20Network.md) |
+| Compute (EC2, Auto Scaling, NLB vs ALB, Lambda) | [Processing](Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20-%20Processing.md) |
+| Files (S3, Glacier) | [Storage](Architecture%20Concepts/MMO/3.%20MMORPG%20Architecture%20-%20Storage.md) |
+| Player data (RDS, DMS, AWS Backup) | [Database](Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture%20-%20Database.md) |
+| Identity, encryption, network lock-down | [Security](Architecture%20Concepts/MMO/5.%20MMORPG%20Architecture%20-%20Security.md) |
+| Foundation map (read last): VPC, NLB, RDS, S3, VPN | [Network](Architecture%20Concepts/MMO/6.%20MMORPG%20Architecture%20-%20Network.md) |
 | Hands-on service labs | [Level 1 Projects](Level%201%20Projects/) · [Level 2](Level%202%20Projects/) |
 
-Read the MMO folder in that order: Overview, then the four pillars, **Network last**. Folder index: [Architecture Concepts/MMO/README.md](Architecture%20Concepts/MMO/README.md).
+Read the MMO folder in numeric order: **1 Overview** → pillars **2–5** → **6 Network last**. Folder index: [Architecture Concepts/MMO/README.md](Architecture%20Concepts/MMO/README.md).
 
 ---
 
