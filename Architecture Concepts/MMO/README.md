@@ -15,4 +15,4 @@ Read the pillars in **numeric order**. **6. Network** is the foundation map and 
 | 5 | [Security](./5.%20MMORPG%20Architecture%20Security.md) | Identity, encryption, threat detection | ~5 min |
 | 6 | [Network](./6.%20MMORPG%20Architecture%20Network.md) | VPC, NLB, private RDS and S3 paths, VPN (**read last**) | ~8 min |
 
-**Phase labels (all pillar docs):** Phase 1 = pilot (one server) · Phase 2 = full lift-and-shift · Phase 3 = expand (Poland, edge, scale-out data/security/compute as needed).
+**Phase labels (all pillar docs):** Phase 1 = pilot (one server) · Phase 2 = full lift-and-shift · Phase 3 = expansion (Poland, edge, scale-out data/security/compute as needed).
