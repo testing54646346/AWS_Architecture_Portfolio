@@ -2,7 +2,7 @@
 
 Creation of a basic NoSQL database using Amazon DynamoDB, exploring the benefits of a fully managed, serverless database service and demonstrating the creation of items.
 
-**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-04-Cost+Budget](../4.%20Cost%20Budget%20Alert%20Creation/4.%20Creating%20a%20Cost%20Budget%20Alert%20in%20AWS.md) · Next: [L1-10-Lambda](../10.%20Create%20Lambda%20Function/10.%20Create%20Lambda%20Function.md)
+**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-04-Cost Budget](../4.%20Cost%20Budget%20Alert%20Creation/4.%20Creating%20a%20Cost%20Budget%20Alert%20in%20AWS.md) · Next: [L1-10-Lambda](../10.%20Create%20Lambda%20Function/10.%20Create%20Lambda%20Function.md)
 
 -----
 
