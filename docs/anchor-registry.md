@@ -82,8 +82,9 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 
 ## Suggested lab trails (interview “build order”)
 
-**MMO minimum path:** L1-08 → L1-07 → L1-01 → L1-09 → L1-03 → L1-06 → L1-10 → L3-01  
-**MMO observability depth:** … → L2-01  
+**MMO lab trail (in each lab `**Trail:**` line):** L1-08 → L1-07 → L1-01 → L1-02 → L1-05 → L1-09 → L1-03 → L1-04 → L1-06 → L1-10 → L2-01  
+**MMO minimum path (core only):** L1-08 → L1-07 → L1-01 → L1-09 → L1-03 → L1-06 → L1-10 → L3-01 (planned)  
+**MMO observability depth:** trail includes L1-04 and ends at L2-01  
 **Robotics integration path:** L1-08 → L1-07 → L3-03 → L1-03
 
 ---

@@ -2,6 +2,8 @@
 
 Implementation of a basic Auto Scaling Group to ensure a minimum number of instances are available, with an SNS stream for notifications.
 
+**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-05-RDS](../5.%20Creating%20a%20Relational%20Database%20in%20RDS/5.%20Creating%20a%20Relational%20Database%20with%20Amazon%20RDS.md) · Next: [L1-03-CloudWatch+SNS+Billing](../3.%20Billing%20Alarms%20with%20Cloudwatch%20%26%20SNS/3.%20Billing%20Alarms%20with%20Cloudwatch%20and%20SNS.md)
+
 -----
 
 ## Project Summary
