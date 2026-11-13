@@ -6,7 +6,7 @@ Creation of a basic NoSQL database using Amazon DynamoDB, exploring the benefits
 
 ## Project Summary
 
-This project details the process of creating a simple NoSQL table using **Amazon DynamoDB**. The primary goal was to understand the core concepts of a managed, serverless NoSQL database and how it differed from a traditional relational database (like the previous RDS project).
+This project details the process of creating a simple NoSQL table using **Amazon DynamoDB**. The primary goal was to understand the core concepts of a managed, serverless NoSQL database and how it differed from a traditional relational database (see [L1-05-RDS](../5.%20Creating%20a%20Relational%20Database%20in%20RDS/5.%20Creating%20a%20Relational%20Database%20with%20Amazon%20RDS.md)).
 
 By leveraging DynamoDB, the project demonstrated a highly scalable and performant method for storing non-relational data without the need to manage any servers, provision throughput, or perform patching. It was a key part of building modern, serverless applications.
 

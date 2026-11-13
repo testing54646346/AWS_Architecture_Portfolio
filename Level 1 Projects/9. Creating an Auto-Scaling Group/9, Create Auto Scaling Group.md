@@ -83,7 +83,7 @@ If this project was conducted in a production environment, several key considera
 
 * **Dynamic Scaling:** Instead of a fixed number of instances, a **dynamic scaling policy** would be enabled. This would automatically scale the group based on **CloudWatch metrics** like incoming traffic, ensuring high availability and optimal performance. If reserved instances were part of the infrastructure, the policy would prioritise those instances to make use of the cost benefits.
 
-* **Elastic Load Balancing:** An **Application Load Balancer (ALB)** would be integrated to distribute traffic evenly across all instances in the Auto Scaling Group. The ALB would also perform **health checks** to ensure only healthy instances receive traffic.
+* **Elastic load balancing:** A **Network Load Balancer (NLB)** in a public subnet would register game or application targets in **private subnets** and perform **health checks** at layer 4 (UDP or TCP). That matches scaled game-world ingress in this portfolio's [MMO use case](../../Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md). Use an **Application Load Balancer (ALB)** only for **HTTP/HTTPS** APIs, not live UDP worlds.
 
 * **Rightsizing:** The **`t3.micro`** instance type, suitable for testing, would be **rightsized** to a more powerful, production-ready instance type based on the expected traffic and compute needs of the applicationwhile keeping cost in mind.
 
