@@ -1,8 +1,11 @@
-# L1-01-EC2 Nginx
+# EC2 Instance Configuration with Nginx Installation
+
+**Lab ID:** L1-01-EC2 Nginx
+
 
 Creation of an EC2 instance and installation of Nginx using the CLI to create a simple front-end interface.
 
-**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-07-VPC Public+Private Subnets](../7.%20Creating%20Public%20%26Private%20Subnets/7.Creating%20a%20Public%20%26%20Private%20Subnet.md) · Next: [L1-02-S3 Static Hosting](../2.%20Static%20Site%20Hosting/2.%20S3%20Bucket%20Config.md)
+**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-07-VPC Public+Private Subnets](../L1-07-VPC Public+Private Subnets/L1-07-VPC Public+Private Subnets.md) · Next: [L1-02-S3 Static Hosting](../L1-02-S3 Static Hosting/L1-02-S3 Static Hosting.md)
 
 -----
 
@@ -132,7 +135,7 @@ A final key learning point was the distinction between the `systemctl start` and
 
 If this project were to be moved to a production environment, several key considerations and enhancements would be necessary to ensure security, scalability, and cost-effectiveness.
 
-* **Public/private subnets:** A **Network Load Balancer (NLB)** would sit in a **public subnet** and forward traffic to workloads in a **private subnet** (no public IP on game or app servers). See [L1-07-VPC Public+Private Subnets](../7.%20Creating%20Public%20%26Private%20Subnets/7.Creating%20a%20Public%20%26%20Private%20Subnet.md). Use an **Application Load Balancer (ALB)** for HTTP/HTTPS only; the portfolio [MMO use case](../../Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md) uses **NLB** for UDP game ingress. 
+* **Public/private subnets:** A **Network Load Balancer (NLB)** would sit in a **public subnet** and forward traffic to workloads in a **private subnet** (no public IP on game or app servers). See [L1-07-VPC Public+Private Subnets](../L1-07-VPC Public+Private Subnets/L1-07-VPC Public+Private Subnets.md). Use an **Application Load Balancer (ALB)** for HTTP/HTTPS only; the portfolio [MMO use case](../../Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md) uses **NLB** for UDP game ingress. 
 
 * **Autoscaling:** To handle variable traffic loads, an **Auto Scaling Group** would also be implemented. This would automatically launch or terminate instances as traffic demands change, ensuring high availability and optimal performance. Traffic size and processing needs would also determine instance family (compute-focused, balanced, etc), type (reserved, spot, on-demand) and burstable credit usage (if applicable).
 

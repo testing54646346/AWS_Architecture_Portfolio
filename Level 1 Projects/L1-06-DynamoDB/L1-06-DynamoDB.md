@@ -1,14 +1,17 @@
-# L1-06-DynamoDB
+# Serverless NoSQL Database with Amazon DynamoDB
+
+**Lab ID:** L1-06-DynamoDB
+
 
 Creation of a basic NoSQL database using Amazon DynamoDB, exploring the benefits of a fully managed, serverless database service and demonstrating the creation of items.
 
-**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-04-Cost Budget](../4.%20Cost%20Budget%20Alert%20Creation/4.%20Creating%20a%20Cost%20Budget%20Alert%20in%20AWS.md) · Next: [L1-10-Lambda](../10.%20Create%20Lambda%20Function/10.%20Create%20Lambda%20Function.md)
+**Trail:** [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) · Previous: [L1-04-Cost Budget](../L1-04-Cost Budget/L1-04-Cost Budget.md) · Next: [L1-10-Lambda](../L1-10-Lambda/L1-10-Lambda.md)
 
 -----
 
 ## Project Summary
 
-This project details the process of creating a simple NoSQL table using **Amazon DynamoDB**. The primary goal was to understand the core concepts of a managed, serverless NoSQL database and how it differed from a traditional relational database (see [L1-05-RDS](../5.%20Creating%20a%20Relational%20Database%20in%20RDS/5.%20Creating%20a%20Relational%20Database%20with%20Amazon%20RDS.md)).
+This project details the process of creating a simple NoSQL table using **Amazon DynamoDB**. The primary goal was to understand the core concepts of a managed, serverless NoSQL database and how it differed from a traditional relational database (see [L1-05-RDS](../L1-05-RDS/L1-05-RDS.md)).
 
 By leveraging DynamoDB, the project demonstrated a highly scalable and performant method for storing non-relational data without the need to manage any servers, provision throughput, or perform patching. It was a key part of building modern, serverless applications.
 

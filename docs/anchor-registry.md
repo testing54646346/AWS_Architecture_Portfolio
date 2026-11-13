@@ -11,16 +11,16 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 
 | Anchor ID | Folder | Service group | One-line outcome |
 |---|---|---|---|
-| L1-01 | `1. EC2 Instance Config With Nginx` | Compute | Single EC2 serves Nginx |
-| L1-02 | `2. Static Site Hosting` | Storage / edge | S3 static site |
-| L1-03 | `3. Billing Alarms with Cloudwatch & SNS` | Observability | Metric alarm → SNS |
-| L1-04 | `4. Cost Budget Alert Creation` | FinOps | Budget notification |
-| L1-05 | `5. Creating a Relational Database in RDS` | Database | RDS instance (teardown same session) |
-| L1-06 | `6. Dynamo DB` | Database | DynamoDB table CRUD |
-| L1-07 | `7. Creating Public &Private Subnets` | Network | VPC public/private subnets |
-| L1-08 | `8. IAM User & Group Configuration` | Security | IAM users/groups/policies |
-| L1-09 | `9. Creating an Auto-Scaling Group` | Compute | ASG + launch template |
-| L1-10 | `10. Create Lambda Function` | Compute / serverless | Lambda handler |
+| L1-01 | `L1-01-EC2 Nginx` | Compute | Single EC2 serves Nginx |
+| L1-02 | `L1-02-S3 Static Hosting` | Storage / edge | S3 static site |
+| L1-03 | `L1-03-CloudWatch+SNS Billing` | Observability | Metric alarm → SNS |
+| L1-04 | `L1-04-Cost Budget` | FinOps | Budget notification |
+| L1-05 | `L1-05-RDS` | Database | RDS instance (teardown same session) |
+| L1-06 | `L1-06-DynamoDB` | Database | DynamoDB table CRUD |
+| L1-07 | `L1-07-VPC Public+Private Subnets` | Network | VPC public/private subnets |
+| L1-08 | `L1-08-IAM Users+Groups` | Security | IAM users/groups/policies |
+| L1-09 | `L1-09-Auto Scaling Group` | Compute | ASG + launch template |
+| L1-10 | `L1-10-Lambda` | Compute / serverless | Lambda handler |
 
 ---
 
@@ -28,7 +28,7 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 
 | Anchor ID | Path | Service group | One-line outcome |
 |---|---|---|---|
-| L2-01 | `Level 2 Projects/datadog-asg-nginx/` *(promote from `.md`)* | Observability + compute | ASG + User Data Nginx + Datadog Agent pattern |
+| L2-01 | `L2-01-ASG Datadog+Nginx` | Observability + compute | ASG + User Data Nginx + Datadog Agent pattern |
 
 ---
 

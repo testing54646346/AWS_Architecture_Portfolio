@@ -26,17 +26,17 @@ Each lab is a single service or a small pairing. They are the hands-on evidence 
 
 | Lab | What it proves | Backs |
 |---|---|---|
-| [L1-01-EC2 Nginx](Level%201%20Projects/1.%20EC2%20Instance%20Config%20With%20Nginx/1.%20EC2%20Instance%20Config%20with%20Nginx%20Install.md) | One instance serving traffic | Game instance |
-| [L1-02-S3 Static Hosting](Level%201%20Projects/2.%20Static%20Site%20Hosting/2.%20S3%20Bucket%20Config.md) | Bucket as origin for files | Patches / marketing (S3) |
-| [L1-03-CloudWatch+SNS Billing](Level%201%20Projects/3.%20Billing%20Alarms%20with%20Cloudwatch%20%26%20SNS/3.%20Billing%20Alarms%20with%20Cloudwatch%20and%20SNS.md) | Cost and metric alerts | Pilot cost ceiling |
-| [L1-04-Cost Budget](Level%201%20Projects/4.%20Cost%20Budget%20Alert%20Creation/4.%20Creating%20a%20Cost%20Budget%20Alert%20in%20AWS.md) | Budget notifications | CEO cost fear |
-| [L1-05-RDS](Level%201%20Projects/5.%20Creating%20a%20Relational%20Database%20in%20RDS/5.%20Creating%20a%20Relational%20Database%20with%20Amazon%20RDS.md) | Managed relational database | Player / character data |
-| [L1-06-DynamoDB](Level%201%20Projects/6.%20Dynamo%20DB/Create%20A%20DynamoDB%20Table.md) | Key-value table | Optional later data path |
-| [L1-07-VPC Public+Private Subnets](Level%201%20Projects/7.%20Creating%20Public%20%26Private%20Subnets/7.Creating%20a%20Public%20%26%20Private%20Subnet.md) | VPC split | NLB public, worlds and RDS private |
-| [L1-08-IAM Users+Groups](Level%201%20Projects/8.%20IAM%20User%20%26%20Group%20Configuration/8.%20IAM%20User%20and%20Group%20Configuration.md) | Access baseline | Security / IT |
-| [L1-09-Auto Scaling Group](Level%201%20Projects/9.%20Creating%20an%20Auto-Scaling%20Group/9,%20Create%20Auto%20Scaling%20Group.md) | Scale-out | Overflow instance (max 2, then 5-6) |
-| [L1-10-Lambda](Level%201%20Projects/10.%20Create%20Lambda%20Function/10.%20Create%20Lambda%20Function.md) | Event-driven compute | Purchases, quests, hours-played |
-| [L2-01-ASG Datadog+Nginx](Level%202%20Projects/1.%20Auto%20Scaling%20Group%20with%20Automatic%20Datadog%20Agent%20%26%20Nginx%20Install.md) | Agent on every scale-out | Hybrid monitoring |
+| [L1-01-EC2 Nginx](Level%201%20Projects/L1-01-EC2%20Nginx/L1-01-EC2%20Nginx.md) | One instance serving traffic | Game instance |
+| [L1-02-S3 Static Hosting](Level%201%20Projects/L1-02-S3%20Static%20Hosting/L1-02-S3%20Static%20Hosting.md) | Bucket as origin for files | Patches / marketing (S3) |
+| [L1-03-CloudWatch+SNS Billing](Level%201%20Projects/L1-03-CloudWatch%2BSNS%20Billing/L1-03-CloudWatch%2BSNS%20Billing.md) | Cost and metric alerts | Pilot cost ceiling |
+| [L1-04-Cost Budget](Level%201%20Projects/L1-04-Cost%20Budget/L1-04-Cost%20Budget.md) | Budget notifications | CEO cost fear |
+| [L1-05-RDS](Level%201%20Projects/L1-05-RDS/L1-05-RDS.md) | Managed relational database | Player / character data |
+| [L1-06-DynamoDB](Level%201%20Projects/L1-06-DynamoDB/L1-06-DynamoDB.md) | Key-value table | Optional later data path |
+| [L1-07-VPC Public+Private Subnets](Level%201%20Projects/L1-07-VPC%20Public%2BPrivate%20Subnets/L1-07-VPC%20Public%2BPrivate%20Subnets.md) | VPC split | NLB public, worlds and RDS private |
+| [L1-08-IAM Users+Groups](Level%201%20Projects/L1-08-IAM%20Users%2BGroups/L1-08-IAM%20Users%2BGroups.md) | Access baseline | Security / IT |
+| [L1-09-Auto Scaling Group](Level%201%20Projects/L1-09-Auto%20Scaling%20Group/L1-09-Auto%20Scaling%20Group.md) | Scale-out | Overflow instance (max 2, then 5-6) |
+| [L1-10-Lambda](Level%201%20Projects/L1-10-Lambda/L1-10-Lambda.md) | Event-driven compute | Purchases, quests, hours-played |
+| [L2-01-ASG Datadog+Nginx](Level%202%20Projects/L2-01-ASG%20Datadog%2BNginx/L2-01-ASG%20Datadog%2BNginx.md) | Agent on every scale-out | Hybrid monitoring |
 
 Labs are built to be torn down the same session. Idle NAT, always-on extras and similar standing cost are called out in the use case, not left running.
 

@@ -1,6 +1,6 @@
 # L1-07: VPC with public and private subnets (diagram mockup)
 
-Source lab: [Creating Public & Private Subnets](../../../Level%201%20Projects/7.%20Creating%20Public%20%26Private%20Subnets/7.Creating%20a%20Public%20%26%20Private%20Subnet.md). Plain boxes only — same layout as the lab prose (IGW on public route table, NAT in public subnet, private default route to NAT, no inbound internet to private instances).
+Source lab: [Creating Public & Private Subnets](../../../Level%201%20Projects/L1-07-VPC%20Public%2BPrivate%20Subnets/L1-07-VPC%20Public%2BPrivate%20Subnets.md). Plain boxes only — same layout as the lab prose (IGW on public route table, NAT in public subnet, private default route to NAT, no inbound internet to private instances).
 
 ```mermaid
 flowchart TB
