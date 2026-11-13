@@ -91,7 +91,17 @@ After item verification, the table was deleted to clean up resources and avoid c
 
 -----
 
-## Production Environment Enhancements
+## Key Learnings & Challenges
+
+The most significant lesson from this project was understanding the trade-offs of a serverless, NoSQL database. Unlike a traditional relational database (like RDS), DynamoDB required careful **schema design and data modeling** from the start, as it lacked the flexibility of SQL joins.
+
+The key differences observed between DynamoDB and RDS were:
+
+  * **Scalability:** DynamoDB provided virtually unlimited scaling and could handle millions of requests per second with consistent, single-digit millisecond latency. This level of performance and scalability is difficult and expensive to achieve with a self-hosted or even a managed relational database.
+  * **Operational Overhead:** As a fully managed, serverless service, DynamoDB required no patching, provisioning, or server management. This was a significant advantage over even a managed service like RDS, which still required some level of operational management.
+  * **Cost Model:** DynamoDB's pay-per-request model meant that payment was only for what was used, making it incredibly cost-effective for spiky or unpredictable workloads. RDS often had a continuous hourly cost regardless of usage.
+
+## Architecture Enhancements & Cost Optimisation for Production Environments
 
 If this project were moved to a production environment, several key enhancements would have been made to ensure security, availability, and cost-effectiveness.
 
@@ -110,15 +120,3 @@ For mission-critical data, **Point-in-Time Recovery (PITR)** would have been ena
 ### TTL Policy & Lifecycle Management 🗑️
 
 To manage costs and data retention, a **Time to Live (TTL) policy** would have been implemented on the table. This would have automatically deleted items after a specified period (e.g., 90 days). To create a comprehensive data archive strategy, a **Lambda function** could have been triggered to move the data into an **S3 bucket** with **lifecycle policies enabled** to transition older data to **S3 Glacier**, a low-cost archival storage solution.
-
------
-
-## Lessons Learned and Challenges
-
-The most significant lesson from this project was understanding the trade-offs of a serverless, NoSQL database. Unlike a traditional relational database (like RDS), DynamoDB required careful **schema design and data modeling** from the start, as it lacked the flexibility of SQL joins.
-
-The key differences observed between DynamoDB and RDS were:
-
-  * **Scalability:** DynamoDB provided virtually unlimited scaling and could handle millions of requests per second with consistent, single-digit millisecond latency. This level of performance and scalability is difficult and expensive to achieve with a self-hosted or even a managed relational database.
-  * **Operational Overhead:** As a fully managed, serverless service, DynamoDB required no patching, provisioning, or server management. This was a significant advantage over even a managed service like RDS, which still required some level of operational management.
-  * **Cost Model:** DynamoDB's pay-per-request model meant that payment was only for what was used, making it incredibly cost-effective for spiky or unpredictable workloads. RDS often had a continuous hourly cost regardless of usage.
