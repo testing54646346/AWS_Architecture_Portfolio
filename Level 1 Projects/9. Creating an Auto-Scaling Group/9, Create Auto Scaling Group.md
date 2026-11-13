@@ -1,10 +1,10 @@
-# Project 3: EC2 Auto Scaling Group with SNS Notifications
+# L1-09-Auto+Scaling+Group
 
 Implementation of a basic Auto Scaling Group to ensure a minimum number of instances are available, with an SNS stream for notifications.
 
 -----
 
-## About the Project
+## Project Summary
 
 This project demonstrates an automated approach to ensuring a highly available and resilient EC2 environment. A static Auto Scaling Group was configured to maintain a desired baseline of running instances, providing a solution for continuous service availability. Leveraging an existing VPC, security group, and an Amazon SNS stream, this project highlights an efficient deployment model and showcases the implementation of a proactive notification system for key scaling events.
 
@@ -38,7 +38,7 @@ The Auto Scaling Group monitors the health of the instances it manages. If an in
 
 -----
 
-## Auto Scaling Group Configuration
+## Infrastructure Provisioning & Configuration
 
 The Auto Scaling Group was configured with basic, static parameters to ensure a fixed number of instances were always running.
 
@@ -59,7 +59,7 @@ The Auto Scaling Group was configured with basic, static parameters to ensure a 
 
 -----
 
-## Deployment
+## Implementation & Deployment
 
 1.  **Create a Launch Template:** A new Launch Template was created to define the instance configuration, including the AMI, instance type, and key pair.
 

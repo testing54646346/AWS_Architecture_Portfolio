@@ -1,10 +1,10 @@
-# Project 6: Serverless NoSQL Database with Amazon DynamoDB
+# L1-06-DynamoDB
 
 Creation of a basic NoSQL database using Amazon DynamoDB, exploring the benefits of a fully managed, serverless database service and demonstrating the creation of items.
 
 -----
 
-## About the Project
+## Project Summary
 
 This project details the process of creating a simple NoSQL table using **Amazon DynamoDB**. The primary goal was to understand the core concepts of a managed, serverless NoSQL database and how it differed from a traditional relational database (like the previous RDS project).
 
@@ -33,7 +33,7 @@ For this project, two items of contact information were manually added to the ta
 
 -----
 
-## Getting Started
+## Implementation & Deployment
 
 This section provided a step-by-step guide for creating and populating the DynamoDB table.
 
@@ -42,7 +42,7 @@ This section provided a step-by-step guide for creating and populating the Dynam
   * An AWS account with appropriate permissions.
   * A basic understanding of NoSQL concepts and primary keys.
 
-### Deployment
+### Deployment Steps
 
 The DynamoDB table and its items were created using both the AWS Management Console and the AWS CLI.
 
@@ -81,7 +81,7 @@ The DynamoDB table and its items were created using both the AWS Management Cons
 
       * The command returned a JSON object representing the item, confirming its existence in the table.
 
-### Post-Deployment Verification & Teardown
+## Post-Deployment Validation & Teardown
 
 After item verification, the table was deleted to clean up resources and avoid charges.
 
@@ -105,18 +105,8 @@ The key differences observed between DynamoDB and RDS were:
 
 If this project were moved to a production environment, several key enhancements would have been made to ensure security, availability, and cost-effectiveness.
 
-### CloudWatch Alarms ⏰
+* **CloudWatch alarms:** To ensure the application performed optimally, **CloudWatch alarms** would have been set up to monitor critical database metrics. Alarms would have been configured to trigger notifications if the table's `ConsumedWriteCapacityUnits` or `ConsumedReadCapacityUnits` exceeded a defined threshold, helping to proactively identify and address performance bottlenecks.
 
-To ensure the application performed optimally, **CloudWatch alarms** would have been set up to monitor critical database metrics. Alarms would have been configured to trigger notifications if the table's `ConsumedWriteCapacityUnits` or `ConsumedReadCapacityUnits` exceeded a defined threshold, helping to proactively identify and address performance bottlenecks.
+* **Point-in-Time Recovery (PITR) and backups:** For mission-critical data, **Point-in-Time Recovery (PITR)** would have been enabled. This provides continuous backups of table data, allowing for restoration to any second within the last 35 days. This is a critical feature for protecting against accidental deletions or application errors.
 
------
-
-### Point-in-Time Recovery (PITR) & Backups 💾
-
-For mission-critical data, **Point-in-Time Recovery (PITR)** would have been enabled. This provides continuous backups of table data, allowing for restoration to any second within the last 35 days. This is a critical feature for protecting against accidental deletions or application errors.
-
------
-
-### TTL Policy & Lifecycle Management 🗑️
-
-To manage costs and data retention, a **Time to Live (TTL) policy** would have been implemented on the table. This would have automatically deleted items after a specified period (e.g., 90 days). To create a comprehensive data archive strategy, a **Lambda function** could have been triggered to move the data into an **S3 bucket** with **lifecycle policies enabled** to transition older data to **S3 Glacier**, a low-cost archival storage solution.
+* **TTL policy and lifecycle management:** To manage costs and data retention, a **Time to Live (TTL) policy** would have been implemented on the table. This would have automatically deleted items after a specified period (e.g., 90 days). To create a comprehensive data archive strategy, a **Lambda function** could have been triggered to move the data into an **S3 bucket** with **lifecycle policies enabled** to transition older data to **S3 Glacier**, a low-cost archival storage solution.
