@@ -10,6 +10,8 @@ This project details the process of creating a simple NoSQL table using **Amazon
 
 By leveraging DynamoDB, the project demonstrated a highly scalable and performant method for storing non-relational data without the need to manage any servers, provision throughput, or perform patching. It was a key part of building modern, serverless applications.
 
+**MMO pillar:** [Database](../../Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture%20Database.md) (Phase 3 sessions and high-volume key-value patterns, not Phase 1 cutover). Context: [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md).
+
 -----
 
 ## Architecture

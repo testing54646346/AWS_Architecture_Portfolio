@@ -8,6 +8,8 @@ Implementation of a basic Auto Scaling Group to ensure a minimum number of insta
 
 This project demonstrates an automated approach to ensuring a highly available and resilient EC2 environment. A static Auto Scaling Group was configured to maintain a desired baseline of running instances, providing a solution for continuous service availability. Leveraging an existing VPC, security group, and an Amazon SNS stream, this project highlights an efficient deployment model and showcases the implementation of a proactive notification system for key scaling events.
 
+**MMO pillar:** [Processing](../../Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md) (overflow Auto Scaling; pilot uses min 1, max 2). Context: [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md).
+
 -----
 
 ## Architecture
