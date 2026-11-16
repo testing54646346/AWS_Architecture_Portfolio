@@ -1,7 +1,7 @@
-Diagrams for networking
-Diagrams for EC2 scaling
-Diagrams for MMO
-Diagrams for Concepts
-Diagrams for Interconnected Services
+# Architecture diagrams
 
-Final idea is to have an interconnected system. The diagrams in each interconnected project will eventually be able to be pieced together. 
+**MMO (v1):** [MMO Architecture Diagrams](MMO/Architecture%20Diagrams.md) — Phase 1 hybrid master plus Processing, Storage, Database, Security, and Network. Shared `MMO-*` box IDs; solid = LIVE lab, dashed = ARCH ONLY.
+
+**Robotics:** not in v1.
+
+The diagrams in each interconnected project are meant to be pieced together with the lab extracts under Level 1 and Level 2.
