@@ -17,6 +17,11 @@ By leveraging RDS, the project demonstrates a highly available, scalable, and se
 **MMO pillar:** [Database](../../Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture%20Database.md) (player and character data on RDS). Placement: [Network](../../Architecture%20Concepts/MMO/6.%20MMORPG%20Architecture%20Network.md). Context: [MMO Overview](../../Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md).
 
 ## Architecture
+
+![Amazon RDS in a private subnet](docs/l1-05-rds.png)
+
+[Source](docs/l1-05-rds.drawio)
+
 This project uses a simple, managed database architecture. An Amazon RDS instance is created within a Virtual Private Cloud (VPC). The database is placed in a private subnet for security, meaning it isn't directly accessible from the public internet. Access to the database is controlled by a security group, which acts as a virtual firewall, allowing connections only from a specific source, such as an EC2 instance or a specific IP address.
 
 This setup ensures the database remains isolated and secure. A user would typically connect from an application server (like an EC2 instance) within the same VPC, which would then communicate with the database. For this project, a temporary security group rule was used to allow access from a specific IP for testing and verification.
