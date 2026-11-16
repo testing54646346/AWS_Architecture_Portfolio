@@ -23,6 +23,10 @@ This project highlights a blend of technical expertise with a focus on deliverin
 
 ## Architecture
 
+![ASG with Nginx and Datadog](docs/l2-01-asg-datadog-nginx.png)
+
+[Source](docs/l2-01-asg-datadog-nginx.drawio)
+
 The architecture consists of a single **Auto Scaling Group** that manages the lifecycle of EC2 instances. The ASG is configured with a **Launch Template**, which defines the instance type (`t2.micro`), the Amazon Machine Image (AMI), and a user data script. This script automatically executes upon instance launch to install and run both the Nginx web server and the Datadog Agent. 
 
 The scaling policy for the ASG was defined with the following parameters: a minimum of 1 instance, a desired capacity of 3 instances, and a maximum of 5 instances. This configuration ensures the application can handle traffic spikes while maintaining cost efficiency during periods of low demand. The Datadog Agent, once installed, sends real-time metrics and logs from the Nginx server back to the Datadog platform, providing a centralized view of performance and health.

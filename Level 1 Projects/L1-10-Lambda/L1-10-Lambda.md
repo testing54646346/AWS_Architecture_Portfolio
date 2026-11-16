@@ -19,6 +19,10 @@ This project showcases the implementation of a basic serverless function using A
 
 ## Architecture
 
+![Lambda test event](docs/l1-10-lambda.png)
+
+[Source](docs/l1-10-lambda.drawio)
+
 The architecture is centered around the core principles of serverless computing. A **Lambda function** acts as a self-contained unit of code that is triggered by an external event. In this case, the event is a JSON payload containing the numbers to be multiplied. The function processes the event, executes the Python code, and returns a JSON response to the caller. All function invocations and outputs are automatically logged to **Amazon CloudWatch** for monitoring and debugging.
 
 This design is highly scalable and cost-effective, as the function only runs and bills for the milliseconds it is actively performing the calculation.

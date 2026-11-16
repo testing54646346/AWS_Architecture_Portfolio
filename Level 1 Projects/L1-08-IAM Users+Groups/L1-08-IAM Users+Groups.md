@@ -19,6 +19,10 @@ This project demonstrates the process of creating a secure IAM user and group wi
 
 ## Architecture
 
+![IAM users and groups](docs/l1-08-iam-users-groups.png)
+
+[Source](docs/l1-08-iam-users-groups.drawio)
+
 This project uses a simple, role-based access control architecture. A new **IAM User Group** is created, and the **AdministratorAccess** policy is attached to it. A new **IAM User** is then created and added to this group. This ensures that the user inherits all administrative permissions from the group, which is a more scalable approach than assigning permissions directly to a user. MFA is configured for the user's console access using a passkey/security key, and a separate access key is generated for programmatic access via the AWS CLI or APIs.
 
 ***

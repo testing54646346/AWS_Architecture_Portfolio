@@ -21,6 +21,10 @@ By leveraging DynamoDB, the project demonstrated a highly scalable and performan
 
 ## Architecture
 
+![DynamoDB on-demand table](docs/l1-06-dynamodb.png)
+
+[Source](docs/l1-06-dynamodb.drawio)
+
 This project used a simple, serverless architecture. A single DynamoDB table was created within an AWS account. The table's schema was defined by a **primary key** that uniquely identified each item. In this case, a partition key was used. The table operated in a fully managed, pay-per-request mode, automatically handling all the underlying infrastructure, replication, and scaling needed to serve data.
 
 For this project, two items of contact information were manually added to the table to demonstrate the data model. Access to the table was controlled by AWS Identity and Access Management (IAM) policies, ensuring only authorized users could perform actions like `PutItem` or `GetItem`.

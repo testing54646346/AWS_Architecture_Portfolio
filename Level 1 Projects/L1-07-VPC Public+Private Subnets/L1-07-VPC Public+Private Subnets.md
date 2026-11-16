@@ -13,6 +13,10 @@ This project outlines the architecture and deployment of a foundational AWS Virt
 
 ## Architecture
 
+![VPC public and private subnets](docs/l1-07-vpc-public-private.png)
+
+[Source](docs/l1-07-vpc-public-private.drawio)
+
 The core of this architecture is a single AWS VPC that is divided into two distinct subnets.
 
   * **VPC (Virtual Private Cloud):** An isolated virtual network that serves as the foundation for the entire infrastructure. This provides full control over the network configuration, including IP address ranges, subnets, and security groups.

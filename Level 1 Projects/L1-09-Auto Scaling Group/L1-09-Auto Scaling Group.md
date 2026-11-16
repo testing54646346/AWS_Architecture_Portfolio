@@ -19,6 +19,10 @@ This project demonstrates an automated approach to ensuring a highly available a
 
 ## Architecture
 
+![EC2 Auto Scaling Group](docs/l1-09-auto-scaling-group.png)
+
+[Source](docs/l1-09-auto-scaling-group.drawio)
+
 This project's architecture is centered around the Auto Scaling Group. A Launch Template defines the configuration for new instances, including the AMI, instance type, and associated security group. An Auto Scaling Group uses this template to ensure the number of running instances remains within a defined minimum and maximum range. An Amazon SNS topic is configured to receive notifications whenever a scaling event occurs, such as a new instance being launched or terminated. 
 
 The Auto Scaling Group monitors the health of the instances it manages. If an instance fails, the group automatically launches a new one to replace it, and a notification is sent to the SNS stream.
