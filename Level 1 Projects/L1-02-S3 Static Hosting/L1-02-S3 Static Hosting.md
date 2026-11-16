@@ -19,6 +19,10 @@ This project showcases the most basic and cost-effective method for hosting a st
 
 ## Architecture
 
+![S3 static website hosting](docs/l1-02-s3-static-hosting.png)
+
+[Source](docs/l1-02-s3-static-hosting.drawio)
+
 The simple architecture involves a user's web browser making a request to the **S3 bucket's** public endpoint. With **Static Website Hosting** enabled, S3 delivers the `index.html` file and any other associated static assets (like CSS or images) directly to the browser. A **public bucket policy** ensures these objects are readable by anyone on the internet, but strict permissions prevent unauthorized modifications.
 
 -----
