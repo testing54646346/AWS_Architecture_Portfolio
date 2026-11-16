@@ -21,7 +21,7 @@ This project details the process of launching and configuring an EC2 instance to
 
 ![EC2 Nginx architecture](docs/l1-01-ec2-nginx.png)
 
-Source: [docs/l1-01-ec2-nginx.drawio](docs/l1-01-ec2-nginx.drawio) — official AWS4 icons (Users → Internet Gateway → security group → EC2/Nginx).
+[Source](docs/l1-01-ec2-nginx.drawio)
 
 This project uses a simple, foundational architecture. A single t3.micro EC2 instance is launched within an AWS Virtual Private Cloud (VPC). The EC2 instance is assigned a public IP address and is associated with a security group that acts as a firewall, allowing specific inbound traffic (ports 22 and 80). 
 
