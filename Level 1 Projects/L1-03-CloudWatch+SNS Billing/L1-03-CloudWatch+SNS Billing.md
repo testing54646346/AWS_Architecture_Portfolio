@@ -19,6 +19,10 @@ This project demonstrates the process of setting up an automated **Cloud Financi
 
 ## Architecture
 
+![CloudWatch billing alarm and SNS](docs/l1-03-cloudwatch-sns-billing.png)
+
+[Source](docs/l1-03-cloudwatch-sns-billing.drawio)
+
 This project uses a simple, event-driven architecture. The flow of data is straightforward:
 
 1.  First, billing metrics were enabled in the AWS Billing console, which sent the `EstimatedCharges` metric to **Amazon CloudWatch**.
