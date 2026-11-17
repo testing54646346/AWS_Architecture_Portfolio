@@ -139,7 +139,7 @@
 
         <mxCell id="e-p-nlb-label" value="UDP world traffic" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-p-nlb">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="0" y="0" as="offset" />
+            <mxPoint x="0" y="130" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -149,7 +149,7 @@
 
         <mxCell id="e-nlb-ec2-label" value="New connections" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-nlb-ec2">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="0" y="0" as="offset" />
+            <mxPoint x="88" y="18" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -169,7 +169,7 @@
 
         <mxCell id="e-ec2-cw-label" value="AWS alarms" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-ec2-cw">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="0" y="-12" as="offset" />
+            <mxPoint x="130" y="22" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -179,7 +179,7 @@
 
         <mxCell id="e-api-lambda-label" value="Purchases / quests" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-api-lambda">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="36" y="0" as="offset" />
+            <mxPoint x="-130" y="95" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -188,19 +188,19 @@
         </mxCell>
 
         <mxCell id="step-2" value="2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#007CBD;strokeColor=default;fontColor=#FFFFFF;fontStyle=1;fontSize=16;fontFamily=Helvetica;shadow=1;glass=0;strokeWidth=2;align=center;verticalAlign=middle;labelBackgroundColor=none;" vertex="1" parent="1">
-          <mxGeometry x="430" y="420" width="28" height="28" as="geometry" />
+          <mxGeometry x="300" y="420" width="28" height="28" as="geometry" />
         </mxCell>
 
         <mxCell id="step-3" value="3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#007CBD;strokeColor=default;fontColor=#FFFFFF;fontStyle=1;fontSize=16;fontFamily=Helvetica;shadow=1;glass=0;strokeWidth=2;align=center;verticalAlign=middle;labelBackgroundColor=none;" vertex="1" parent="1">
-          <mxGeometry x="900" y="500" width="28" height="28" as="geometry" />
+          <mxGeometry x="990" y="210" width="28" height="28" as="geometry" />
         </mxCell>
 
         <mxCell id="legend-bg" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;fillColor=light-dark(#EDF3FF,#305363);strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1050" y="30" width="480" height="720" as="geometry" />
+          <mxGeometry x="1050" y="30" width="480" height="460" as="geometry" />
         </mxCell>
 
         <mxCell id="legend-container" connectable="0" style="group" value="" vertex="1" parent="1">
-          <mxGeometry height="680" width="440" x="1070" y="50" as="geometry" />
+          <mxGeometry height="420" width="440" x="1070" y="50" as="geometry" />
         </mxCell>
 
         <mxCell id="legend-title" value="Traffic flow" style="text;html=1;align=left;verticalAlign=top;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="legend-container">

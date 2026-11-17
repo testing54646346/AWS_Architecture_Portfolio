@@ -81,7 +81,7 @@
           <mxGeometry x="41" y="28" width="48" height="48" as="geometry" />
         </mxCell>
 
-        <mxCell id="svc-ec2-label" value="Amazon EC2&lt;div&gt;&lt;i&gt;MMO-CMP-01 · no public IP&lt;/i&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;fontSize=10;fontFamily=Helvetica;fontColor=#232F3E;whiteSpace=wrap;" vertex="1" parent="svc-ec2">
+        <mxCell id="svc-ec2-label" value="Amazon EC2&lt;div&gt;&lt;i&gt;MMO-CMP-01 · private&lt;/i&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;fontSize=10;fontFamily=Helvetica;fontColor=#232F3E;whiteSpace=wrap;" vertex="1" parent="svc-ec2">
           <mxGeometry x="4" y="80" width="122" height="48" as="geometry" />
         </mxCell>
 
@@ -153,7 +153,7 @@
 
         <mxCell id="e-igw-nlb-label" value="Public route" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-igw-nlb">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="0" y="-16" as="offset" />
+            <mxPoint x="0" y="-40" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -193,7 +193,7 @@
 
         <mxCell id="e-nat-igw-label" value="Private outbound" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-nat-igw">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="0" y="14" as="offset" />
+            <mxPoint x="90" y="-55" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -203,7 +203,7 @@
 
         <mxCell id="e-vpn-igw-label" value="Hybrid admin" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontSize=11;fontFamily=Helvetica;fontColor=#545B64;" connectable="0" vertex="1" parent="e-vpn-igw">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-40" y="-22" as="offset" />
+            <mxPoint x="0" y="-32" as="offset" />
           </mxGeometry>
         </mxCell>
 
@@ -220,11 +220,11 @@
         </mxCell>
 
         <mxCell id="legend-bg" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;fillColor=light-dark(#EDF3FF,#305363);strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="1">
-          <mxGeometry x="1050" y="30" width="480" height="720" as="geometry" />
+          <mxGeometry x="1050" y="30" width="480" height="460" as="geometry" />
         </mxCell>
 
         <mxCell id="legend-container" connectable="0" style="group" value="" vertex="1" parent="1">
-          <mxGeometry height="680" width="440" x="1070" y="50" as="geometry" />
+          <mxGeometry height="420" width="440" x="1070" y="50" as="geometry" />
         </mxCell>
 
         <mxCell id="legend-title" value="Traffic flow" style="text;html=1;align=left;verticalAlign=top;fontSize=16;fontStyle=1;fontFamily=Helvetica;" vertex="1" parent="legend-container">
