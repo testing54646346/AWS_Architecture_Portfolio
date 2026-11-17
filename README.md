@@ -24,19 +24,19 @@ Read the MMO folder in numeric order: **1 Overview** → pillars **2-5** → **6
 
 Each lab is a single service or a small pairing. They are the hands-on evidence behind the MMO boxes, not a separate beginner track.
 
-| Lab | What it proves | Backs |
-|---|---|---|
-| [L1-01-EC2 Nginx](Level%201%20Projects/L1-01-EC2%20Nginx/L1-01-EC2%20Nginx.md) | One instance serving traffic | Game instance |
-| [L1-02-S3 Static Hosting](Level%201%20Projects/L1-02-S3%20Static%20Hosting/L1-02-S3%20Static%20Hosting.md) | Bucket as origin for files | Patches / marketing (S3) |
-| [L1-03-CloudWatch+SNS Billing](Level%201%20Projects/L1-03-CloudWatch%2BSNS%20Billing/L1-03-CloudWatch%2BSNS%20Billing.md) | Cost and metric alerts | Pilot cost ceiling |
-| [L1-04-Cost Budget](Level%201%20Projects/L1-04-Cost%20Budget/L1-04-Cost%20Budget.md) | Budget notifications | CEO cost fear |
-| [L1-05-RDS](Level%201%20Projects/L1-05-RDS/L1-05-RDS.md) | Managed relational database | Player / character data |
-| [L1-06-DynamoDB](Level%201%20Projects/L1-06-DynamoDB/L1-06-DynamoDB.md) | Key-value table | Optional later data path |
-| [L1-07-VPC Public+Private Subnets](Level%201%20Projects/L1-07-VPC%20Public%2BPrivate%20Subnets/L1-07-VPC%20Public%2BPrivate%20Subnets.md) | VPC split | NLB public, worlds and RDS private |
-| [L1-08-IAM Users+Groups](Level%201%20Projects/L1-08-IAM%20Users%2BGroups/L1-08-IAM%20Users%2BGroups.md) | Access baseline | Security / IT |
-| [L1-09-Auto Scaling Group](Level%201%20Projects/L1-09-Auto%20Scaling%20Group/L1-09-Auto%20Scaling%20Group.md) | Scale-out | Overflow instance (max 2, then 5-6) |
-| [L1-10-Lambda](Level%201%20Projects/L1-10-Lambda/L1-10-Lambda.md) | Event-driven compute | Purchases, quests, hours-played |
-| [L2-01-ASG Datadog+Nginx](Level%202%20Projects/L2-01-ASG%20Datadog%2BNginx/L2-01-ASG%20Datadog%2BNginx.md) | Agent on every scale-out | Hybrid monitoring |
+| Lab | What it proves |
+|---|---|
+| [L1-01-EC2 Nginx](Level%201%20Projects/L1-01-EC2%20Nginx/L1-01-EC2%20Nginx.md) | One instance serving traffic |
+| [L1-02-S3 Static Hosting](Level%201%20Projects/L1-02-S3%20Static%20Hosting/L1-02-S3%20Static%20Hosting.md) | Bucket as origin for files |
+| [L1-03-CloudWatch+SNS Billing](Level%201%20Projects/L1-03-CloudWatch%2BSNS%20Billing/L1-03-CloudWatch%2BSNS%20Billing.md) | Cost and metric alerts |
+| [L1-04-Cost Budget](Level%201%20Projects/L1-04-Cost%20Budget/L1-04-Cost%20Budget.md) | Budget notifications |
+| [L1-05-RDS](Level%201%20Projects/L1-05-RDS/L1-05-RDS.md) | Managed relational database |
+| [L1-06-DynamoDB](Level%201%20Projects/L1-06-DynamoDB/L1-06-DynamoDB.md) | Key-value table |
+| [L1-07-VPC Public+Private Subnets](Level%201%20Projects/L1-07-VPC%20Public%2BPrivate%20Subnets/L1-07-VPC%20Public%2BPrivate%20Subnets.md) | VPC split |
+| [L1-08-IAM Users+Groups](Level%201%20Projects/L1-08-IAM%20Users%2BGroups/L1-08-IAM%20Users%2BGroups.md) | Access baseline |
+| [L1-09-Auto Scaling Group](Level%201%20Projects/L1-09-Auto%20Scaling%20Group/L1-09-Auto%20Scaling%20Group.md) | Scale-out |
+| [L1-10-Lambda](Level%201%20Projects/L1-10-Lambda/L1-10-Lambda.md) | Event-driven compute |
+| [L2-01-ASG Datadog+Nginx](Level%202%20Projects/L2-01-ASG%20Datadog%2BNginx/L2-01-ASG%20Datadog%2BNginx.md) | Agent on every scale-out |
 
 Labs are built to be torn down the same session. Idle NAT, always-on extras and similar standing cost are called out in the use case, not left running.
 
