@@ -1,6 +1,6 @@
 # Architecture diagrams
 
-**MMO (v1):** [MMO Architecture Diagrams](MMO/Architecture%20Diagrams.md) — Phase 1 hybrid master plus Processing, Storage, Database, Security, and Network. Shared `MMO-*` box IDs; solid = LIVE lab, dashed = ARCH ONLY.
+**MMO (v1):** [MMO Architecture Diagrams](MMO/Architecture%20Diagrams.md) — Phase 1 hybrid master plus Processing, Storage, Database, Security, and Network. Shared `MMO-*` box IDs.
 
 **Robotics:** not in v1.
 

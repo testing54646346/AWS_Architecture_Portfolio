@@ -49,7 +49,7 @@
           <mxGeometry x="41" y="28" width="48" height="48" as="geometry" />
         </mxCell>
 
-        <mxCell id="svc-nlb-label" value="NLB UDP&lt;div&gt;&lt;i&gt;not ALB · ARCH&lt;/i&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;fontSize=10;fontFamily=Helvetica;fontColor=#232F3E;whiteSpace=wrap;" vertex="1" parent="svc-nlb">
+        <mxCell id="svc-nlb-label" value="NLB UDP&lt;div&gt;&lt;i&gt;not ALB&lt;/i&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=top;fontSize=10;fontFamily=Helvetica;fontColor=#232F3E;whiteSpace=wrap;" vertex="1" parent="svc-nlb">
           <mxGeometry x="4" y="80" width="122" height="48" as="geometry" />
         </mxCell>
 
@@ -215,7 +215,7 @@
           <mxGeometry x="0" y="2" width="40" height="38" as="geometry" />
         </mxCell>
 
-        <mxCell id="step-1-legend-desc" value="&lt;div&gt;&lt;b&gt;UDP through the NLB&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style='color: light-dark(rgb(0,0,0), rgb(255,255,255));'&gt;Live movement is UDP, so this is an NLB not an ALB. Game servers sit in private subnets. ARCH until an NLB lab exists.&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingTop=-4;fontSize=14;labelBackgroundColor=none;whiteSpace=wrap;fontFamily=Helvetica;" vertex="1" parent="step-1-legend">
+        <mxCell id="step-1-legend-desc" value="&lt;div&gt;&lt;b&gt;UDP through the NLB&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style='color: light-dark(rgb(0,0,0), rgb(255,255,255));'&gt;Live movement is UDP, so this is an NLB not an ALB. Game servers sit in private subnets.&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;spacingTop=-4;fontSize=14;labelBackgroundColor=none;whiteSpace=wrap;fontFamily=Helvetica;" vertex="1" parent="step-1-legend">
           <mxGeometry x="52" y="0" width="378" height="110" as="geometry" />
         </mxCell>
 
@@ -243,9 +243,6 @@
           <mxGeometry x="52" y="0" width="378" height="110" as="geometry" />
         </mxCell>
 
-        <mxCell id="legend-line-styles-group" value="&lt;b&gt;Line styles&lt;/b&gt;&lt;br&gt;Solid — player UDP and AWS alarms&lt;br&gt;Dashed — Datadog agent and planned API path&lt;br&gt;Phase 3 ECS/Fargate and CloudFront are not on this Phase 1 map" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;fillColor=light-dark(#F5F5F5,#29393B);strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="legend-container">
-          <mxGeometry x="0" y="430" width="400" height="120" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
