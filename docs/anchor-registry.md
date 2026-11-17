@@ -3,7 +3,7 @@
 > **Canonical cross-link index** for [`AWS_Architecture_Portfolio`](https://github.com/testing54646346/AWS_Architecture_Portfolio).  
 > When adding a lab or diagram box, **add a row here first**, then update the lab README and use-case README.
 
-Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice1000 `L1000/Portfolio/`).
+v1 use case is **MMO only**. Later verticals (robotics / manufacturing) stay in the vault until they ship as a second L4 folder.
 
 ---
 
@@ -38,7 +38,6 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 |---|---|---|---|
 | L3-01 | `Level 3 Projects/l3-01-serverless-game-api-stub/` | Integration | HTTP API + Lambda + DynamoDB session stub |
 | L3-02 | `Level 3 Projects/l3-02-s3-lambda-dynamodb/` | Integration | S3 event → Lambda → DynamoDB |
-| L3-03 | `Level 3 Projects/l3-03-eventbridge-sqs/` | Integration | EventBridge → SQS → Lambda (Robotics telemetry mock) |
 
 ---
 
@@ -63,20 +62,7 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 | MMO-GL-01 | GameLift / dedicated servers | — | ARCH ONLY | |
 
 **Use case entry point:** `Architecture Concepts/MMO/README.md`  
-**Pillar docs (read order):** `1. MMORPG Architecture Overview.md` -> `2. … Processing` -> `3. Storage` -> `4. Database` -> `5. Security` -> `6. … Network` (foundation map last).
-
----
-
-## Robotics diagram boxes → anchors (seed)
-
-| Box ID | Component | Anchor lab(s) | LIVE / ARCH |
-|---|---|---|---|
-| ROB-NET-01 | Industrial VPC / segmentation | L1-07 | LIVE |
-| ROB-SEC-01 | Least-privilege IAM | L1-08 | LIVE |
-| ROB-INT-01 | Telemetry fan-out | L3-03 | planned |
-| ROB-OBS-01 | Plant floor → dashboards | L1-03, L2-01 | LIVE / mixed |
-
-**Use case entry point:** `Architecture Concepts/Robotics Company/` *(L4 README TBD)*
+**Pillar docs (read order):** `1. MMORPG Architecture Overview.md` → `2. … Processing` → `3. Storage` → `4. Database` → `5. Security` → `6. … Network` (foundation map last).
 
 ---
 
@@ -84,8 +70,7 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 
 **MMO lab trail (in each lab `**Trail:**` line):** L1-08 → L1-07 → L1-01 → L1-02 → L1-05 → L1-09 → L1-03 → L1-04 → L1-06 → L1-10 → L2-01  
 **MMO minimum path (core only):** L1-08 → L1-07 → L1-01 → L1-09 → L1-03 → L1-06 → L1-10 → L3-01 (planned)  
-**MMO observability depth:** trail includes L1-04 and ends at L2-01  
-**Robotics integration path:** L1-08 → L1-07 → L3-03 → L1-03
+**MMO observability depth:** trail includes L1-04 and ends at L2-01
 
 ---
 
@@ -93,4 +78,5 @@ Spec: see vault note **AWS portfolio — lab ↔ use case ouroboros** (Lattice10
 
 | Date | Change |
 |---|---|
+| 2026-11-17 | MMO-only v1; robotics / manufacturing rows moved to the vault |
 | 2026-11-02 | Initial registry + MMO/ROB seed rows (ouroboros linking model) |

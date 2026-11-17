@@ -9,7 +9,7 @@ Sales-engineering style AWS work: one customer-shaped use case, with hands-on la
 | If you want… | Open |
 |---|---|
 | The story (discovery, stakeholders, fit/risks, pilot criteria) | [MMO Overview](Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) |
-| The diagrams (hybrid master + five pillars) | [MMO Architecture Diagrams](Architecture%20Concepts/MMO/Architecture%20Diagrams.md) |
+| Hybrid master diagram | [MMO Overview](Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) (each pillar embeds its own figure) |
 | Compute (EC2, Auto Scaling, NLB vs ALB, Lambda) | [Processing](Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md) |
 | Files (S3, Glacier) | [Storage](Architecture%20Concepts/MMO/3.%20MMORPG%20Architecture%20Storage.md) |
 | Player data (RDS, DMS, AWS Backup) | [Database](Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture%20Database.md) |
@@ -46,7 +46,7 @@ Labs are built to be torn down the same session. Idle NAT, always-on extras and 
 ## Layout
 
 ```text
-Architecture Concepts/   Use cases (start with MMO)
+Architecture Concepts/   Use cases (MMO only in v1)
   MMO/                   Overview + five pillars
 Level 1 Projects/        Single-service labs
 Level 2 Projects/        Integrated lab (Datadog on ASG)

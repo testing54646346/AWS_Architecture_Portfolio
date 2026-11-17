@@ -1,0 +1,5 @@
+# Export scratch (never ship)
+*.cut.png
+*.raw.png
+_del.json
+README-ROOT-DRAFT.md

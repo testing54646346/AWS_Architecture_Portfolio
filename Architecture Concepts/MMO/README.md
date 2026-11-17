@@ -4,7 +4,7 @@
 
 **Start here:** [1. MMORPG Architecture Overview.md](./1.%20MMORPG%20Architecture%20Overview.md) (hybrid-first use case: discovery, stakeholders, proposal, fit/risks, pilot criteria).
 
-Read the pillars in **numeric order**. **6. Network** is the foundation map and comes **last**; it shows where Processing, Storage, Database and Security sit on the wire.
+Read the pillars in **numeric order**. **6. Network** is the foundation map and comes **last**; it shows where Processing, Storage, Database and Security sit.
 
 | # | Doc | Role | Read time |
 |---|-----|------|-----------|
@@ -15,6 +15,6 @@ Read the pillars in **numeric order**. **6. Network** is the foundation map and 
 | 5 | [Security](./5.%20MMORPG%20Architecture%20Security.md) | Identity, encryption, threat detection | ~5 min |
 | 6 | [Network](./6.%20MMORPG%20Architecture%20Network.md) | VPC, NLB, private RDS and S3 paths, VPN (**read last**) | ~8 min |
 
-**Diagrams:** [Architecture Diagrams.md](./Architecture%20Diagrams.md) (index + box IDs). Each pillar embeds its PNG; Overview is the hybrid master.
+**Diagrams:** each pillar embeds its PNG; Overview is the hybrid master.
 
 **Phase labels (all pillar docs):** Phase 1 = pilot (one server) · Phase 2 = full lift-and-shift · Phase 3 = expansion (Poland, edge, scale-out data/security/compute as needed).
