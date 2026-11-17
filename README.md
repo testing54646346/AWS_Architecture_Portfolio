@@ -9,7 +9,6 @@ Sales-engineering style AWS work: one customer-shaped use case, with hands-on la
 | If you want… | Open |
 |---|---|
 | The story (discovery, stakeholders, fit/risks, pilot criteria) | [MMO Overview](Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) |
-| Hybrid master diagram | [MMO Overview](Architecture%20Concepts/MMO/1.%20MMORPG%20Architecture%20Overview.md) (each pillar embeds its own figure) |
 | Compute (EC2, Auto Scaling, NLB vs ALB, Lambda) | [Processing](Architecture%20Concepts/MMO/2.%20MMORPG%20Architecture%20Processing.md) |
 | Files (S3, Glacier) | [Storage](Architecture%20Concepts/MMO/3.%20MMORPG%20Architecture%20Storage.md) |
 | Player data (RDS, DMS, AWS Backup) | [Database](Architecture%20Concepts/MMO/4.%20MMORPG%20Architecture%20Database.md) |
