@@ -3,3 +3,14 @@
 *.raw.png
 _del.json
 README-ROOT-DRAFT.md
+
+# Local secrets / AWS creds
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+
+# Old console GIFs (labs use draw.io PNGs under docs/)
+*.gif
