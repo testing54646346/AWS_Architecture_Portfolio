@@ -28,8 +28,6 @@ Read the MMO folder in numeric order: **1 Overview** → pillars **2-5** → **6
 
 Each lab is a single service or a small pairing. They are the hands-on evidence behind the MMO boxes, not a separate beginner track.
 
-**LIVE** = stood up in a lab and torn down the same session. **ARCH** = drawn on the use-case diagrams only (NLB, Site-to-Site VPN, NAT Gateway, WAF, session API). Those ARCH boxes are not rows below.
-
 | Lab | What it proves | LIVE / ARCH |
 |---|---|---|
 | [L1-01-EC2 Nginx](Level%201%20Projects/L1-01-EC2%20Nginx/L1-01-EC2%20Nginx.md) | One instance serving traffic | LIVE |
@@ -44,15 +42,4 @@ Each lab is a single service or a small pairing. They are the hands-on evidence 
 | [L1-10-Lambda](Level%201%20Projects/L1-10-Lambda/L1-10-Lambda.md) | Event-driven compute | LIVE |
 | [L2-01-ASG Datadog+Nginx](Level%202%20Projects/L2-01-ASG%20Datadog%2BNginx/L2-01-ASG%20Datadog%2BNginx.md) | Agent on every scale-out | LIVE |
 
-Labs are built to be torn down the same session. Idle NAT, always-on extras and similar standing cost are called out in the use case, not left running.
-
----
-
-## Layout
-
-```text
-Architecture Concepts/   Use cases (MMO only in v1)
-  MMO/                   Overview + five pillars
-Level 1 Projects/        Single-service labs
-Level 2 Projects/        Integrated lab (Datadog on ASG)
-```
+Labs are built to be torn down the same session.
