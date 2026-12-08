@@ -1,8 +1,6 @@
 # AWS Architecture Portfolio
 
-Sales-engineering style AWS work: one customer-shaped use case, with hands-on labs as the proof.
-
-**In one line:** A games studio moving an MMO from three office racks to AWS, hybrid first (one world, then the rest), shaped by discovery with the CEO, lead developer, IT and security.
+A games studio moving an MMO from three office racks to AWS, hybrid first (one world, then the rest), shaped by discovery with the CEO, lead developer, IT and security.
 
 ![Phase 1 hybrid MMO](Architecture%20Concepts/MMO/diagrams/phase-1-hybrid.png)
 
